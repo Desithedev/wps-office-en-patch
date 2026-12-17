@@ -18,7 +18,12 @@ if [[ -z "$OFFICE_DIR" ]]; then
     exit 0
 fi
 
-# 1. Copy core mui/en_US missing files (no-clobber: keeps newer upstream en_US files)
+# 1. Remove bundled zh_CN mui on /opt installs (deb/rpm) so WPS never falls back to Chinese
+if [[ "$OFFICE_DIR" == "/opt/kingsoft/wps-office/office6" && -d "${OFFICE_DIR}/mui/zh_CN" ]]; then
+    rm -rf "${OFFICE_DIR}/mui/zh_CN"
+fi
+
+# 2. Copy core mui/en_US missing files (no-clobber: keeps newer upstream en_US files)
 if [[ -d "${OVERLAY_ROOT}/mui/en_US" ]]; then
     mkdir -p "${OFFICE_DIR}/mui/en_US"
     cp -rn "${OVERLAY_ROOT}/mui/en_US/." "${OFFICE_DIR}/mui/en_US/"

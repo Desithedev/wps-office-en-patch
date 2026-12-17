@@ -52,9 +52,24 @@ cd wps-office-en-patch
 ./install.sh
 ```
 
+#### Updating WPS Office later & re-applying English
+
+- **Ubuntu / Debian / Linux Mint (APT):** `./install.sh` automatically registers an APT hook (`/etc/apt/apt.conf.d/99-wps-office-en-patch`). Whenever you upgrade with `sudo apt install ./wps-office_*.deb`, English is re-applied automatically.
+- **Fedora (`dnf`) / `dpkg -i` / other distros:** After installing a newer `.rpm` or `.deb`, re-apply English with one command (no need to re-clone):
+
+```bash
+sudo wps-office-en-patch
+```
+
+- **If your user interface ever resets back to Chinese:** Restore the English user config with:
+
+```bash
+mkdir -p ~/.config/Kingsoft && cp /usr/share/wps-office-en-patch/Office.conf ~/.config/Kingsoft/Office.conf
+```
+
 ---
 
-## Re-apply manually (if needed)
+## Re-apply manually (any distro)
 
 ```bash
 sudo wps-office-en-patch

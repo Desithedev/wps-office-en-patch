@@ -16,8 +16,10 @@ else
     sudo install -Dm644 "${SCRIPT_DIR}/Office.conf" /etc/xdg/Kingsoft/Office.conf
     sudo install -Dm755 "${SCRIPT_DIR}/wps-office-en-patch.sh" /usr/local/bin/wps-office-en-patch
 
-    if [[ -d /opt/kingsoft/wps-office/office6/mui/zh_CN ]]; then
-        sudo rm -rf /opt/kingsoft/wps-office/office6/mui/zh_CN
+    if [[ -d /etc/apt/apt.conf.d ]]; then
+        echo "==> APT detected: installing auto-patch hook (/etc/apt/apt.conf.d/99-wps-office-en-patch)..."
+        printf 'DPkg::Post-Invoke { "if [ -x /usr/local/bin/wps-office-en-patch ]; then /usr/local/bin/wps-office-en-patch; fi"; };\n' \
+            | sudo tee /etc/apt/apt.conf.d/99-wps-office-en-patch >/dev/null
     fi
 
     sudo /usr/local/bin/wps-office-en-patch
