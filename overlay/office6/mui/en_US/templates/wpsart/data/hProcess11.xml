@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<dgm:dataModel xmlns:dgm="http://schemas.openxmlformats.org/drawingml/2006/diagram" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+  <dgm:ptLst>
+    <dgm:pt modelId="{F52A2853-DFFF-408A-936E-AF71DDC2CAF7}" type="doc">
+      <dgm:prSet loTypeId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" loCatId="process" qsTypeId="urn:microsoft.com/office/officeart/2005/8/quickstyle/simple1" qsCatId="simple" csTypeId="urn:microsoft.com/office/officeart/2005/8/colors/accent1_2" csCatId="accent1" phldr="0" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{4B5109E4-B12C-4F9A-B64F-082FF2197613}">
+      <dgm:prSet phldrT="[Text]" phldr="1" />
+      <dgm:spPr />
+      <dgm:t>
+        <a:bodyPr />
+        <a:lstStyle />
+        <a:p>
+          <a:endParaRPr lang="en-US" />
+        </a:p>
+      </dgm:t>
+    </dgm:pt>
+    <dgm:pt modelId="{0AE973E6-98F4-4806-A38D-B6129F35AADF}" type="parTrans" cxnId="{B9933542-DBF1-407F-A5E7-1FAFF157B155}">
+      <dgm:prSet />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{1E542688-DEE5-450C-829F-3CDC8903312A}" type="sibTrans" cxnId="{B9933542-DBF1-407F-A5E7-1FAFF157B155}">
+      <dgm:prSet />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{FE72A570-C5C0-4448-B42E-284549BD7E68}">
+      <dgm:prSet phldrT="[Text]" phldr="1" />
+      <dgm:spPr />
+      <dgm:t>
+        <a:bodyPr />
+        <a:lstStyle />
+        <a:p>
+          <a:endParaRPr lang="en-US" />
+        </a:p>
+      </dgm:t>
+    </dgm:pt>
+    <dgm:pt modelId="{7282BBF6-8247-459F-9252-059E2607443E}" type="parTrans" cxnId="{2C80CCD4-AD0D-4422-B18B-21E977BC1450}">
+      <dgm:prSet />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{2D17BC64-4211-4F4A-9248-B9A78E6C0AA4}" type="sibTrans" cxnId="{2C80CCD4-AD0D-4422-B18B-21E977BC1450}">
+      <dgm:prSet />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{69718E4D-5A74-42F0-B30B-F7F5404446D7}">
+      <dgm:prSet phldrT="[Text]" phldr="1" />
+      <dgm:spPr />
+      <dgm:t>
+        <a:bodyPr />
+        <a:lstStyle />
+        <a:p>
+          <a:endParaRPr lang="en-US" />
+        </a:p>
+      </dgm:t>
+    </dgm:pt>
+    <dgm:pt modelId="{EA078EC6-A517-47F8-8162-162E781CA3D1}" type="parTrans" cxnId="{0E654DC4-A757-4A7F-9B25-7B4D52E45CE7}">
+      <dgm:prSet />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{FB83D7D8-2B2E-4E5B-9427-37504A185F84}" type="sibTrans" cxnId="{0E654DC4-A757-4A7F-9B25-7B4D52E45CE7}">
+      <dgm:prSet />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{34E19B8F-6B03-4E20-94D5-CDD1ED2E1978}" type="pres">
+      <dgm:prSet presAssocID="{F52A2853-DFFF-408A-936E-AF71DDC2CAF7}" presName="Name0" presStyleCnt="0">
+        <dgm:presLayoutVars>
+          <dgm:dir />
+          <dgm:resizeHandles val="exact" />
+        </dgm:presLayoutVars>
+      </dgm:prSet>
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{AC321633-D89E-4516-BDB4-7EB14EDB36DB}" type="pres">
+      <dgm:prSet presAssocID="{F52A2853-DFFF-408A-936E-AF71DDC2CAF7}" presName="arrow" presStyleLbl="bgShp" presStyleIdx="0" presStyleCnt="1" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{69FE3A6F-C0A1-475B-ADA9-9A8E8FDB47BD}" type="pres">
+      <dgm:prSet presAssocID="{F52A2853-DFFF-408A-936E-AF71DDC2CAF7}" presName="points" presStyleCnt="0" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{E3DAA2AA-1D0F-4B12-BDA5-B6B4969FC62C}" type="pres">
+      <dgm:prSet presAssocID="{4B5109E4-B12C-4F9A-B64F-082FF2197613}" presName="compositeA" presStyleCnt="0" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{4EBE0530-6232-44AC-B3C5-652A471F1A28}" type="pres">
+      <dgm:prSet presAssocID="{4B5109E4-B12C-4F9A-B64F-082FF2197613}" presName="textA" presStyleLbl="revTx" presStyleIdx="0" presStyleCnt="3">
+        <dgm:presLayoutVars>
+          <dgm:bulletEnabled val="1" />
+        </dgm:presLayoutVars>
+      </dgm:prSet>
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{CE769C6B-1770-4C3B-B742-2AEEB8897CD1}" type="pres">
+      <dgm:prSet presAssocID="{4B5109E4-B12C-4F9A-B64F-082FF2197613}" presName="circleA" presStyleLbl="node1" presStyleIdx="0" presStyleCnt="3" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{8794C922-7BB7-4C0B-9040-2994C09DEA6D}" type="pres">
+      <dgm:prSet presAssocID="{4B5109E4-B12C-4F9A-B64F-082FF2197613}" presName="spaceA" presStyleCnt="0" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{0B34AA85-25A5-40CF-AED2-FEA95D621913}" type="pres">
+      <dgm:prSet presAssocID="{1E542688-DEE5-450C-829F-3CDC8903312A}" presName="space" presStyleCnt="0" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{87B53B51-689D-4B00-AC5D-DB5440A37CAF}" type="pres">
+      <dgm:prSet presAssocID="{FE72A570-C5C0-4448-B42E-284549BD7E68}" presName="compositeB" presStyleCnt="0" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{DCB3995A-96F1-4DD9-A9EC-7A19434570E4}" type="pres">
+      <dgm:prSet presAssocID="{FE72A570-C5C0-4448-B42E-284549BD7E68}" presName="textB" presStyleLbl="revTx" presStyleIdx="1" presStyleCnt="3">
+        <dgm:presLayoutVars>
+          <dgm:bulletEnabled val="1" />
+        </dgm:presLayoutVars>
+      </dgm:prSet>
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{A96AB0F2-7BAD-471A-97CA-80609AB01A16}" type="pres">
+      <dgm:prSet presAssocID="{FE72A570-C5C0-4448-B42E-284549BD7E68}" presName="circleB" presStyleLbl="node1" presStyleIdx="1" presStyleCnt="3" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{F91B7F86-28A0-46C6-A092-47898C8E7E6A}" type="pres">
+      <dgm:prSet presAssocID="{FE72A570-C5C0-4448-B42E-284549BD7E68}" presName="spaceB" presStyleCnt="0" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{2D91D3D6-0EB9-4E66-A48C-08E3E08342B8}" type="pres">
+      <dgm:prSet presAssocID="{2D17BC64-4211-4F4A-9248-B9A78E6C0AA4}" presName="space" presStyleCnt="0" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{868B0C4D-3E61-46A2-B387-7ACDC0658899}" type="pres">
+      <dgm:prSet presAssocID="{69718E4D-5A74-42F0-B30B-F7F5404446D7}" presName="compositeA" presStyleCnt="0" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{5C3AE9ED-FE80-46C0-BCF6-4DBA5FD0ACD5}" type="pres">
+      <dgm:prSet presAssocID="{69718E4D-5A74-42F0-B30B-F7F5404446D7}" presName="textA" presStyleLbl="revTx" presStyleIdx="2" presStyleCnt="3">
+        <dgm:presLayoutVars>
+          <dgm:bulletEnabled val="1" />
+        </dgm:presLayoutVars>
+      </dgm:prSet>
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{87AA3E51-1084-48AD-AD53-6F744742938C}" type="pres">
+      <dgm:prSet presAssocID="{69718E4D-5A74-42F0-B30B-F7F5404446D7}" presName="circleA" presStyleLbl="node1" presStyleIdx="2" presStyleCnt="3" />
+      <dgm:spPr />
+    </dgm:pt>
+    <dgm:pt modelId="{3DA4705D-35AF-4434-BC2D-A783C39144DE}" type="pres">
+      <dgm:prSet presAssocID="{69718E4D-5A74-42F0-B30B-F7F5404446D7}" presName="spaceA" presStyleCnt="0" />
+      <dgm:spPr />
+    </dgm:pt>
+  </dgm:ptLst>
+  <dgm:cxnLst>
+    <dgm:cxn modelId="{8DD027A0-F697-4F07-B120-829A809C51B4}" type="presOf" srcId="{FE72A570-C5C0-4448-B42E-284549BD7E68}" destId="{DCB3995A-96F1-4DD9-A9EC-7A19434570E4}" srcOrd="0" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{787F07A7-6D97-4821-868A-2A8F5BB8060C}" type="presOf" srcId="{4B5109E4-B12C-4F9A-B64F-082FF2197613}" destId="{4EBE0530-6232-44AC-B3C5-652A471F1A28}" srcOrd="0" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{2C80CCD4-AD0D-4422-B18B-21E977BC1450}" srcId="{F52A2853-DFFF-408A-936E-AF71DDC2CAF7}" destId="{FE72A570-C5C0-4448-B42E-284549BD7E68}" srcOrd="1" destOrd="0" parTransId="{7282BBF6-8247-459F-9252-059E2607443E}" sibTransId="{2D17BC64-4211-4F4A-9248-B9A78E6C0AA4}" />
+    <dgm:cxn modelId="{B9933542-DBF1-407F-A5E7-1FAFF157B155}" srcId="{F52A2853-DFFF-408A-936E-AF71DDC2CAF7}" destId="{4B5109E4-B12C-4F9A-B64F-082FF2197613}" srcOrd="0" destOrd="0" parTransId="{0AE973E6-98F4-4806-A38D-B6129F35AADF}" sibTransId="{1E542688-DEE5-450C-829F-3CDC8903312A}" />
+    <dgm:cxn modelId="{408BC4F5-61A2-4D66-845F-0E7413052A16}" type="presOf" srcId="{69718E4D-5A74-42F0-B30B-F7F5404446D7}" destId="{5C3AE9ED-FE80-46C0-BCF6-4DBA5FD0ACD5}" srcOrd="0" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{0E654DC4-A757-4A7F-9B25-7B4D52E45CE7}" srcId="{F52A2853-DFFF-408A-936E-AF71DDC2CAF7}" destId="{69718E4D-5A74-42F0-B30B-F7F5404446D7}" srcOrd="2" destOrd="0" parTransId="{EA078EC6-A517-47F8-8162-162E781CA3D1}" sibTransId="{FB83D7D8-2B2E-4E5B-9427-37504A185F84}" />
+    <dgm:cxn modelId="{18FE9F5F-D36A-49A4-8E2C-22134B23DE39}" type="presOf" srcId="{F52A2853-DFFF-408A-936E-AF71DDC2CAF7}" destId="{34E19B8F-6B03-4E20-94D5-CDD1ED2E1978}" srcOrd="0" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{6E237FFB-377D-4027-B22E-682E1A1DA799}" type="presParOf" srcId="{34E19B8F-6B03-4E20-94D5-CDD1ED2E1978}" destId="{AC321633-D89E-4516-BDB4-7EB14EDB36DB}" srcOrd="0" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{788F1F20-C4CC-472B-AD40-5EFACA5D3DE2}" type="presParOf" srcId="{34E19B8F-6B03-4E20-94D5-CDD1ED2E1978}" destId="{69FE3A6F-C0A1-475B-ADA9-9A8E8FDB47BD}" srcOrd="1" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{6D91EEC3-0D84-40D8-A08F-F130AE0C05E3}" type="presParOf" srcId="{69FE3A6F-C0A1-475B-ADA9-9A8E8FDB47BD}" destId="{E3DAA2AA-1D0F-4B12-BDA5-B6B4969FC62C}" srcOrd="0" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{9E0C3A68-6AFE-4A40-9FC8-9FD25BED75CB}" type="presParOf" srcId="{E3DAA2AA-1D0F-4B12-BDA5-B6B4969FC62C}" destId="{4EBE0530-6232-44AC-B3C5-652A471F1A28}" srcOrd="0" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{59FE9837-69B4-44C7-80E4-C4CF5F2EDA83}" type="presParOf" srcId="{E3DAA2AA-1D0F-4B12-BDA5-B6B4969FC62C}" destId="{CE769C6B-1770-4C3B-B742-2AEEB8897CD1}" srcOrd="1" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{3216B793-001A-4719-9414-2307AFDFF5EE}" type="presParOf" srcId="{E3DAA2AA-1D0F-4B12-BDA5-B6B4969FC62C}" destId="{8794C922-7BB7-4C0B-9040-2994C09DEA6D}" srcOrd="2" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{F0A1B4A6-1E56-4F72-81B7-BC86B4378FEE}" type="presParOf" srcId="{69FE3A6F-C0A1-475B-ADA9-9A8E8FDB47BD}" destId="{0B34AA85-25A5-40CF-AED2-FEA95D621913}" srcOrd="1" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{56CA4BEF-8DA4-4FBA-B13C-F8FEE19015E4}" type="presParOf" srcId="{69FE3A6F-C0A1-475B-ADA9-9A8E8FDB47BD}" destId="{87B53B51-689D-4B00-AC5D-DB5440A37CAF}" srcOrd="2" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{32B32AA0-F478-4B8F-BAC3-754E05413211}" type="presParOf" srcId="{87B53B51-689D-4B00-AC5D-DB5440A37CAF}" destId="{DCB3995A-96F1-4DD9-A9EC-7A19434570E4}" srcOrd="0" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{1A6FBE43-CAB8-4776-ADDA-4927CBCAB2B8}" type="presParOf" srcId="{87B53B51-689D-4B00-AC5D-DB5440A37CAF}" destId="{A96AB0F2-7BAD-471A-97CA-80609AB01A16}" srcOrd="1" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{3720E5A1-6450-4742-992B-3AD0A64A8DB1}" type="presParOf" srcId="{87B53B51-689D-4B00-AC5D-DB5440A37CAF}" destId="{F91B7F86-28A0-46C6-A092-47898C8E7E6A}" srcOrd="2" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{993A8094-70A6-47C0-92EA-4DE159CCE5DF}" type="presParOf" srcId="{69FE3A6F-C0A1-475B-ADA9-9A8E8FDB47BD}" destId="{2D91D3D6-0EB9-4E66-A48C-08E3E08342B8}" srcOrd="3" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{462B28E6-2ADF-4494-8CE0-C2C6D66C27B6}" type="presParOf" srcId="{69FE3A6F-C0A1-475B-ADA9-9A8E8FDB47BD}" destId="{868B0C4D-3E61-46A2-B387-7ACDC0658899}" srcOrd="4" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{2745475E-543D-4848-8FFB-8FED59F1230D}" type="presParOf" srcId="{868B0C4D-3E61-46A2-B387-7ACDC0658899}" destId="{5C3AE9ED-FE80-46C0-BCF6-4DBA5FD0ACD5}" srcOrd="0" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{31A3A900-848B-496A-AF4F-17614658E8EB}" type="presParOf" srcId="{868B0C4D-3E61-46A2-B387-7ACDC0658899}" destId="{87AA3E51-1084-48AD-AD53-6F744742938C}" srcOrd="1" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+    <dgm:cxn modelId="{96CDE4EB-934A-4BD4-87EA-B461A59E7ECC}" type="presParOf" srcId="{868B0C4D-3E61-46A2-B387-7ACDC0658899}" destId="{3DA4705D-35AF-4434-BC2D-A783C39144DE}" srcOrd="2" destOrd="0" presId="urn:microsoft.com/office/officeart/2005/8/layout/hProcess11" />
+  </dgm:cxnLst>
+  <dgm:bg />
+  <dgm:whole />
+  <dgm:extLst>
+    <a:ext uri="http://schemas.microsoft.com/office/drawing/2008/diagram">
+      <dsp:dataModelExt xmlns:dsp="http://schemas.microsoft.com/office/drawing/2008/diagram" relId="rId6" minVer="http://schemas.openxmlformats.org/drawingml/2006/diagram" />
+    </a:ext>
+  </dgm:extLst>
+</dgm:dataModel>

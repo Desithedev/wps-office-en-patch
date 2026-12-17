@@ -1,0 +1,5 @@
+The WPS Web Control allows you to embed trusted third-party websites into WPS application documents.
+Besides providing web functionality, these trusted third-party websites can also:
+1.Access document content.
+2.Interact with the WPS application.
+3.Access computer resources.

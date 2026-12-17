@@ -1,0 +1,9 @@
+{
+    "applicationName": "PDF Compression",
+    "titlebar": {
+        "appName": "PDF Compression"
+    },
+    "shortcutName": "PDF Compression",
+    "shortcutDescription": "Provide PDF compression service, support batch compression and advanced compression"
+}
+  

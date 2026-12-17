@@ -1,0 +1,13 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = wps-office-cn
+Target = wps-office
+Target = wps-office-365
+Target = wps-office-en-patch
+
+[Action]
+Description = Applying WPS Office English (en_US) language pack & Wayland/Hyprland patches...
+When = PostTransaction
+Exec = /usr/bin/wps-office-en-patch

@@ -1,0 +1,40 @@
+{
+ 
+    "author": "Zhuhai Kingsoft Office Software Co., Ltd.",
+    "category": "Format Conversion",
+    "applicationName": "WPS PDF Converter",
+
+  
+
+  
+
+    "usedDeclaration": "Terms of use content, in HTML format",
+  
+
+    "customServiceDescription": "Scan WeChat QR code to contact WPS customer service",
+  
+
+    "shortcutName": "WPS PDF Converter",
+
+    "shortcutDescription": "WPS PDF Converter",
+
+  
+
+  
+
+    "popularizationTitle": "Mobile Conversion",
+    "popularizationDescription": "Scan WeChat QR code to convert",
+  
+    "titlebar": {
+        "appName":"WPS PDF Converter",
+        "actions": {
+            "customer": {
+
+                "text": "Mobile Conversion",
+
+                "tooltip": "Scan WeChat QR code to convert"
+            }
+        }
+    }
+  }
+  
